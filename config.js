@@ -28,11 +28,14 @@ var appLanding = {
     "tombol": ["Coba demo","https://app.donat.id/"]
   },
   "slides": [
-    {"kelas":"v0","art":"design","ikonPos":"ka","pill":"Kerangka web DonatJS","judul":"Aplikasi web tanpa server dan tanpa build step. [[Tiga berkas, selesai.]]","teks":"DonatJS merender antarmuka dari data JSON langsung di peramban. Tanpa npm, tanpa bundler, tanpa konfigurasi build. Satu aplikasi cukup index.html, config.js, dan satu berkas data.","tombol":[["Coba demo","https://app.donat.id/"],["Lihat cara kerja","#cara"]]},
+    {"kelas":"v0","art":"donat","ikonPos":"ka","pill":"Kerangka web DonatJS","judul":"Aplikasi web tanpa server, [[dan tanpa build step.]]","teks":"Tiga berkas, selesai, DonatJS merender antarmuka dari data JSON langsung di peramban. Tanpa npm, tanpa bundler, tanpa konfigurasi build. Satu aplikasi cukup index.html, config.js, dan satu berkas data.","tombol":[["Coba demo","https://app.donat.id/"],["Lihat cara kerja","#cara"]]},
     {"kelas":"v1","art":"donat","ikonPos":"kb","pill":"Bisa diperiksa","judul":"Klaim di sini [[punya tautan buktinya.]]","teks":"Merek terdaftar, hak cipta tercatat, paten sederhana dalam proses. Kami tulis juga apa yang belum bisa dilakukan, supaya Anda tidak perlu menemukannya sendiri.","tombol":[["Lihat bukti","#bukti"],["Baca batasannya","#batas"]]},
     {"kelas":"v2","art":"koin","ikonPos":"ki","pill":"Tiga jalur","judul":"Pakai, sesuaikan, atau [[pelajari sendiri.]]","teks":"Butuh aplikasi jadi? Coba di app.donat.id. Butuh yang disesuaikan? Ada jalur kustomisasi. Ingin merakit sendiri? Mulai dari kit dan materi belajar.","tombol":[["Coba aplikasi","https://app.donat.id/"],["Belajar dan membangun","https://learn.donat.id/"]]}
   ],
   "bagian": [
+
+    {"tipe":"slide","jarak":["20","0"]},
+
 
     {"tipe":"angka","item":[
       {"nama":"Dependensi","icon":"lock","isi":"0","info":"tanpa npm, bundler, atau build step"},
@@ -41,7 +44,6 @@ var appLanding = {
       {"nama":"Server","icon":"check","isi":"0","info":"hosting statis saja"}
     ]},
 
-    {"tipe":"slide","jarak":["20","0"]},
 
     {"tipe":"banding","id":"beda","eyebrow":"Kenapa kerangka ini","judul":"Banyak aplikasi tidak butuh tumpukan alat sebesar itu.","teks":"Kebanyakan aplikasi kecil dan menengah berupa formulir, tabel, status, dan laporan. DonatJS menjawab kebutuhan itu dengan sedikit bagian bergerak.",
      "kiri":{"judul":"Setup yang biasa","ikon":"x","coret":1,"item":["Pasang toolchain: npm, bundler, konfigurasi build","Pantau pembaruan dependensi dan celah keamanannya","Siapkan server atau layanan hosting aplikasi","Pindah versi kerangka berarti migrasi"]},
@@ -62,9 +64,9 @@ var appLanding = {
      "langkah":[["Tulis datanya","Isi config.js dan berkas data. Isinya hanya data; tidak ada kode yang perlu Anda tulis untuk halaman dasar."],["Kerangka merender","Kerangka dari kit.donat.id membaca data itu dan menyusun halaman di peramban."],["Unggah dan buka","Taruh tiga berkas di hosting statis apa saja. Tidak ada langkah build."]]},
 
     {"tipe":"kartu","id":"bukti","eyebrow":"Bukti","judul":"Yang bisa diperiksa, bukan hanya diklaim.","teks":"Tiga generasi kerangka: Ktupad (2019), BayamJS (2023), DonatJS (2024). Nomor di bawah bisa dicek di pangkalan data DJKI.","kolom":3,"ikonOpasitas":0.3,"item":[
-      {"ikon":"check","judul":"Merek terdaftar","teks":"DonatJS, No. IDM001514641."},
-      {"ikon":"file","judul":"Hak cipta tercatat","teks":"Ktupad EC00201952487, BayamJS EC00202367008, DonatJS EC00202414144, dan DonatJS LMS No. Pencatatan 001201606."},
-      {"ikon":"design","judul":"Paten sederhana: dalam proses","teks":"S00202603129, No. Pengumuman 2026/S/01193. Statusnya permohonan; belum diberikan."}
+      {"ikon":"file","judul":"Merek terdaftar","teks":"DonatJS, No. IDM001514641."},
+      {"ikon":"file","judul":"Hak cipta tercatat","teks":"Ktupad EC00201952487, BayamJS EC00202367008, DonatJS EC00202414144."},
+      {"ikon":"file","judul":"Paten sederhana: dalam proses","teks":"S00202603129, No. Pengumuman 2026/S/01193. Statusnya permohonan; belum diberikan."}
     ]},
 
     {"tipe":"katalog","id":"katalog","eyebrow":"Contoh","judul":"Lima aplikasi untuk dicoba sekarang.","tb":"aplikasi","kunci":"slug","per":"kelompok","desk":"deskripsi","cari":"Cari contoh aplikasi","tombol":"Buka demo","ikonBawaan":"database",
